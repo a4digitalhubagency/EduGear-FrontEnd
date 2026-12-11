@@ -31,7 +31,7 @@ export function EduGearLogo({
       height={80}
       unoptimized
       loading="eager"
-      className={cn(withWordmark ? "h-8" : "h-11", "w-auto shrink-0", className)}
+      className={cn("h-7 w-auto shrink-0", className)}
     />
   );
 }
